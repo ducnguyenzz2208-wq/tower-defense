@@ -1,0 +1,10 @@
+*.exe
+*.o
+chrono_war
+.vscode/
+.dist/
+raylib/
+include/
+lib/
+Thumbs.db
+.DS_Store
